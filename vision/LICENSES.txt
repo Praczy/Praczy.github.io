@@ -1,0 +1,8 @@
+onnxruntime-web (ort.wasm.min.js, ort-wasm-simd-threaded.mjs, ort-wasm-simd-threaded.wasm)
+MIT License, Copyright (c) Microsoft Corporation
+https://github.com/microsoft/onnxruntime/blob/main/LICENSE
+
+SigLIP 2 base patch16 224 (downloaded from Hugging Face on the first scan; foods.json was made with its text model)
+Apache License 2.0, Google
+https://huggingface.co/google/siglip2-base-patch16-224
+https://www.apache.org/licenses/LICENSE-2.0

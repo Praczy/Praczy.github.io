@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <!-- viewport-fit=cover makes the safe-area insets real. No maximum-scale: all inputs are 16 px, so iOS does not zoom by itself. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Steady</title>
+    <!-- Private app: keep it out of search engines. -->
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#121412" />
+    <meta name="color-scheme" content="dark" />
+    <!-- Opens without browser bars when added to the home screen. -->
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Steady" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <!-- The react-native-web style reset, as in Expo's default template. -->
+    <style id="expo-reset">
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+        background-color: #0d0f0d;
+      }
+      body {
+        overflow: hidden;
+        overscroll-behavior: none;
+        -webkit-tap-highlight-color: transparent;
+      }
+      /* Controls answer at once and a long press never selects their label; content text stays selectable. */
+      [role='button'],
+      [role='tab'],
+      [role='radio'],
+      [role='switch'],
+      [role='checkbox'],
+      button {
+        touch-action: manipulation;
+        -webkit-user-select: none;
+        user-select: none;
+        -webkit-touch-callout: none;
+      }
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+  <link rel="icon" href="/favicon.ico"/></head>
+  <body>
+    <noscript>Steady needs JavaScript to run.</noscript>
+    <div id="root"></div>
+  <script src="/_expo/static/js/web/__expo-metro-runtime-852cfd124ba251ce4afb9a697cab0118.js" defer></script><script src="/_expo/static/js/web/__common-c731b1e4636a506c07b71fa5a8295aca.js" defer></script><script src="/_expo/static/js/web/entry-b5cdb232c103a9004c865b7375229f87.js" defer></script>
+</body>
+</html>

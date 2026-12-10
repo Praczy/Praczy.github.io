@@ -1,0 +1,1 @@
+__d(function(g,r,i,a,m,_e,d){"use strict";Object.defineProperty(_e,'__esModule',{value:!0}),Object.defineProperty(_e,"default",{enumerable:!0,get:function(){return l}});var e,t=r(d[0]),u=(e=t)&&e.__esModule?e:{default:e},n=r(d[1]),o=r(d[2]);function l(){return(0,o.jsx)(u.default,{style:{flex:1,backgroundColor:n.color.bg}})}},784,[109,821,6]);
